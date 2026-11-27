@@ -1,3 +1,3 @@
-I'm PandaMine5. I make High quality Minecraft texture packs.
+I make high quality Minecraft content.
 
-![](https://skillicons.dev/icons?i=github,obsidian,vscode,vscodium,html,css,ps&perline=5)
+![](https://skillicons.dev/icons?i=github,vscodium,ps&perline=5)
